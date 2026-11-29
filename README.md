@@ -93,4 +93,3 @@ python -m unittest discover -s tests -v
 
 C++ checks are added to CTest and can be run with `.\scripts\build-core.ps1 -RunTests` on a machine with CMake and a C++17 compiler. Do not treat a passing demo or unit suite as proof of microphone/model quality.
 
-
