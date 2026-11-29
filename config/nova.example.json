@@ -1,0 +1,44 @@
+{
+  "core": {
+    "host": "127.0.0.1",
+    "port": 8765,
+    "connect_timeout_seconds": 3.0
+  },
+  "audio": {
+    "sample_rate": 16000,
+    "channels": 1,
+    "frame_ms": 20,
+    "endpoint_silence_ms": 700,
+    "minimum_speech_ms": 240,
+    "maximum_utterance_ms": 15000,
+    "vad_rms_threshold": 0.012,
+    "preroll_ms": 300
+  },
+  "wakeword": {
+    "phrase": "Hey NOVA",
+    "model_path": "models/hey_nova.onnx",
+    "threshold": 0.65
+  },
+  "stt": {
+    "model": "base",
+    "language": null,
+    "device": "cpu",
+    "compute_type": "int8",
+    "beam_size": 1
+  },
+  "tts": {
+    "backend": "silent"
+  },
+  "llm": {
+    "provider": "disabled"
+  },
+  "memory": {
+    "provider": "in_memory"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/nova.log",
+    "record_transcripts": false
+  }
+}
+
