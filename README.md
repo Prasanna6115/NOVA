@@ -13,11 +13,9 @@ NOVA is a modular Windows voice-assistant foundation for a CPU-only laptop. The 
 
 The demo is a protocol milestone. It does not provide an LLM answer, and it does not prove that microphone capture, wake-word accuracy, Tamil recognition quality, or TTS works on a particular laptop. No audio models are loaded in demo mode.
 
-## JARVIS reference and source reuse
+## Project license
 
 NOVA itself has no project license selected yet, so no license file is included. Keep this repository private unless and until you choose its sharing terms.
-
-The requested reference is [Sharmakunal7777/Jarvis](https://github.com/Sharmakunal7777/Jarvis). Its current default-branch root has no `LICENSE` file, and GitHub's `LICENSE` lookup returns 404. NOVA therefore does **not** copy JARVIS source files. The repository informed only high-level component choices. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Windows setup
 
@@ -49,7 +47,7 @@ The first microphone-mode use may download the Whisper `base` model from its ups
 
 ## Hey NOVA wake word
 
-There is no pretrained openWakeWord model for **“Hey NOVA”** in this repository. The adapter loads only `models/hey_nova.onnx`; it will not silently substitute a differently trained “Hey Jarvis” model. Train and validate a custom model using the openWakeWord documentation, review all training-data and model licenses, and place the resulting ONNX file at that path. See [models/README.md](models/README.md).
+There is no pretrained openWakeWord model for **“Hey NOVA”** in this repository. The adapter loads only `models/hey_nova.onnx`; it will not silently substitute a model trained for a different wake phrase. Train and validate a custom model using the openWakeWord documentation, review all training-data and model licenses, and place the resulting ONNX file at that path. See [models/README.md](models/README.md).
 
 The openWakeWord library code is Apache-2.0, but the upstream bundled pretrained models use CC BY-NC-SA 4.0. NOVA does not bundle or auto-download those model files.
 
